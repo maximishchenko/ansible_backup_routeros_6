@@ -1,0 +1,9 @@
+---
+backup_export_config:
+  is_sensitive: false
+
+backup_binary_dump:
+  is_encrypted: true
+
+backup_encryption:
+  is_enabled: false

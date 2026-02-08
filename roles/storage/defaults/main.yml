@@ -1,0 +1,8 @@
+---
+storage_ftp:
+  is_enabled: false
+  port: 21
+  root_dir: /
+
+storage_folder:
+  is_enabled: true
